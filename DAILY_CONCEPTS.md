@@ -1691,4 +1691,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-11-29 -->
+<!-- daily-concept-index: 90 -->
+## 2026-11-29 — LRU Cache
+
+**Core question:** How to implement a least-recently-used cache?
+
+**Things to check:**
+
+- What data structures are best for LRU?
+- How to combine hash map and linked list?
+- How to handle concurrency?
+- How to implement expiration?
+
+**Exercise:** Implement an LRU cache with O(1) operations. Include get and put with automatic eviction.
+
+**My notes:**
+
 - 
