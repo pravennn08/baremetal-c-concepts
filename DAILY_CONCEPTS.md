@@ -1710,4 +1710,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-11-30 -->
+<!-- daily-concept-index: 91 -->
+## 2026-11-30 — Priority Queues and Heaps
+
+**Core question:** How to manage items by priority?
+
+**Things to check:**
+
+- How to implement a binary heap?
+- What are the heapify operations?
+- How to implement heap sort?
+- How to implement a d-ary heap?
+
+**Exercise:** Implement a max-heap with insert, extract-max, and increase-key operations. Use it to implement heap sort.
+
+**My notes:**
+
 - 
