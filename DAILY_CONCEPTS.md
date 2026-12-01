@@ -1729,4 +1729,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-01 -->
+<!-- daily-concept-index: 92 -->
+## 2026-12-01 — Tries and Prefix Trees
+
+**Core question:** How to efficiently store and search strings?
+
+**Things to check:**
+
+- What are the benefits of a trie over a hash table?
+- How to implement a compressed trie?
+- How to handle string completion?
+- How to store additional metadata?
+
+**Exercise:** Implement an auto-complete system using a trie. Support inserting words and retrieving all words with a given prefix.
+
+**My notes:**
+
 - 
