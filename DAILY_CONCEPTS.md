@@ -1767,4 +1767,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-03 -->
+<!-- daily-concept-index: 94 -->
+## 2026-12-03 — Dijkstra's Algorithm
+
+**Core question:** How to find shortest paths in weighted graphs?
+
+**Things to check:**
+
+- What is the algorithm's complexity?
+- How to use a priority queue?
+- How to handle negative edges?
+- What are the optimization strategies?
+
+**Exercise:** Implement Dijkstra's algorithm using a min-heap. Test on a road network and print shortest paths.
+
+**My notes:**
+
 - 
