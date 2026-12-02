@@ -1748,4 +1748,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-02 -->
+<!-- daily-concept-index: 93 -->
+## 2026-12-02 — Graph Algorithms
+
+**Core question:** How to represent and traverse graphs?
+
+**Things to check:**
+
+- What are adjacency lists vs matrices?
+- How to implement BFS and DFS?
+- How to find shortest paths?
+- How to detect cycles?
+
+**Exercise:** Implement a graph with adjacency list. Add BFS and DFS traversals. Implement topological sort.
+
+**My notes:**
+
 - 
