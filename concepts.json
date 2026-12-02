@@ -4274,7 +4274,7 @@
     },
     {
       "date": "2027-08-23",
-      "title": "Message Queues",
+      "title": "Persistent Message Queues",
       "core_question": "How to implement message queues in C?",
       "things_to_check": [
         "What are message queues?",
@@ -4381,16 +4381,1468 @@
       "exercise": "Implement a prototype for a complex data structure with cloning."
     },
     {
-      "date": "2026-09-01",
-      "title": "Memory Layout of a C Program",
-      "core_question": "What lives in text, data, bss, heap, and stack?",
+      "date": "2027-09-01",
+      "title": "Memory-Mapped Files and mmap",
+      "core_question": "How should a C systems program handle memory-mapped files and mmap safely and predictably?",
       "things_to_check": [
-        "Where are global variables stored?",
-        "What happens to uninitialized static variables?",
-        "How does stack frame layout work?",
-        "How to inspect memory segments at runtime?"
+        "What problem does memory-mapped files and mmap solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
       ],
-      "exercise": "Write a program that prints the addresses of a local variable, a global variable, a static variable, and a dynamically allocated pointer. Map these to their segments."
+      "exercise": "Build a small C example for memory-mapped files and mmap. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-02",
+      "title": "Page Alignment and Memory Protection",
+      "core_question": "How should a C systems program handle page alignment and memory protection safely and predictably?",
+      "things_to_check": [
+        "What problem does page alignment and memory protection solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for page alignment and memory protection. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-03",
+      "title": "Copy-on-Write Memory",
+      "core_question": "How should a C systems program handle copy-on-write memory safely and predictably?",
+      "things_to_check": [
+        "What problem does copy-on-write memory solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for copy-on-write memory. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-04",
+      "title": "Guard Pages and Stack Overflow Detection",
+      "core_question": "How should a C systems program handle guard pages and stack overflow detection safely and predictably?",
+      "things_to_check": [
+        "What problem does guard pages and stack overflow detection solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for guard pages and stack overflow detection. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-05",
+      "title": "Custom Memory Allocators",
+      "core_question": "How should a C systems program handle custom memory allocators safely and predictably?",
+      "things_to_check": [
+        "What problem does custom memory allocators solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for custom memory allocators. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-06",
+      "title": "Arena and Pool Allocators",
+      "core_question": "How should a C systems program handle arena and pool allocators safely and predictably?",
+      "things_to_check": [
+        "What problem does arena and pool allocators solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for arena and pool allocators. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-07",
+      "title": "Object Pools for Fixed-Size Data",
+      "core_question": "How should a C systems program handle object pools for fixed-size data safely and predictably?",
+      "things_to_check": [
+        "What problem does object pools for fixed-size data solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for object pools for fixed-size data. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-08",
+      "title": "Memory Fragmentation and Allocation Strategy",
+      "core_question": "How should a C systems program handle memory fragmentation and allocation strategy safely and predictably?",
+      "things_to_check": [
+        "What problem does memory fragmentation and allocation strategy solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for memory fragmentation and allocation strategy. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-09",
+      "title": "Cache Lines and False Sharing",
+      "core_question": "How should a C systems program handle cache lines and false sharing safely and predictably?",
+      "things_to_check": [
+        "What problem does cache lines and false sharing solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for cache lines and false sharing. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-10",
+      "title": "Data-Oriented Design in C",
+      "core_question": "How should a C systems program handle data-oriented design in c safely and predictably?",
+      "things_to_check": [
+        "What problem does data-oriented design in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for data-oriented design in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-11",
+      "title": "Structure Padding and ABI Layout",
+      "core_question": "How should a C systems program handle structure padding and abi layout safely and predictably?",
+      "things_to_check": [
+        "What problem does structure padding and abi layout solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for structure padding and abi layout. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-12",
+      "title": "Flexible Array Members",
+      "core_question": "How should a C systems program handle flexible array members safely and predictably?",
+      "things_to_check": [
+        "What problem does flexible array members solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for flexible array members. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-13",
+      "title": "Tagged Unions and Variant Data",
+      "core_question": "How should a C systems program handle tagged unions and variant data safely and predictably?",
+      "things_to_check": [
+        "What problem does tagged unions and variant data solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for tagged unions and variant data. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-14",
+      "title": "Opaque Types and Information Hiding",
+      "core_question": "How should a C systems program handle opaque types and information hiding safely and predictably?",
+      "things_to_check": [
+        "What problem does opaque types and information hiding solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for opaque types and information hiding. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-15",
+      "title": "Ownership Conventions for C APIs",
+      "core_question": "How should a C systems program handle ownership conventions for c apis safely and predictably?",
+      "things_to_check": [
+        "What problem does ownership conventions for c apis solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for ownership conventions for c apis. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-16",
+      "title": "Borrowed Pointers and Lifetime Rules",
+      "core_question": "How should a C systems program handle borrowed pointers and lifetime rules safely and predictably?",
+      "things_to_check": [
+        "What problem does borrowed pointers and lifetime rules solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for borrowed pointers and lifetime rules. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-17",
+      "title": "Reference Counting in C",
+      "core_question": "How should a C systems program handle reference counting in c safely and predictably?",
+      "things_to_check": [
+        "What problem does reference counting in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for reference counting in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-18",
+      "title": "Intrusive Data Structures",
+      "core_question": "How should a C systems program handle intrusive data structures safely and predictably?",
+      "things_to_check": [
+        "What problem does intrusive data structures solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for intrusive data structures. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-19",
+      "title": "Safe Reallocation Patterns",
+      "core_question": "How should a C systems program handle safe reallocation patterns safely and predictably?",
+      "things_to_check": [
+        "What problem does safe reallocation patterns solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for safe reallocation patterns. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-20",
+      "title": "Secure Memory Clearing",
+      "core_question": "How should a C systems program handle secure memory clearing safely and predictably?",
+      "things_to_check": [
+        "What problem does secure memory clearing solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for secure memory clearing. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-21",
+      "title": "Compiler Warnings as a Quality Gate",
+      "core_question": "How should a C systems program handle compiler warnings as a quality gate safely and predictably?",
+      "things_to_check": [
+        "What problem does compiler warnings as a quality gate solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for compiler warnings as a quality gate. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-22",
+      "title": "Static Analysis with GCC and Clang",
+      "core_question": "How should a C systems program handle static analysis with gcc and clang safely and predictably?",
+      "things_to_check": [
+        "What problem does static analysis with gcc and clang solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for static analysis with gcc and clang. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-23",
+      "title": "Sanitizers for C Programs",
+      "core_question": "How should a C systems program handle sanitizers for c programs safely and predictably?",
+      "things_to_check": [
+        "What problem does sanitizers for c programs solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for sanitizers for c programs. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-24",
+      "title": "Undefined Behavior Sanitizer",
+      "core_question": "How should a C systems program handle undefined behavior sanitizer safely and predictably?",
+      "things_to_check": [
+        "What problem does undefined behavior sanitizer solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for undefined behavior sanitizer. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-25",
+      "title": "Address Sanitizer",
+      "core_question": "How should a C systems program handle address sanitizer safely and predictably?",
+      "things_to_check": [
+        "What problem does address sanitizer solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for address sanitizer. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-26",
+      "title": "Thread Sanitizer",
+      "core_question": "How should a C systems program handle thread sanitizer safely and predictably?",
+      "things_to_check": [
+        "What problem does thread sanitizer solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for thread sanitizer. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-27",
+      "title": "Valgrind and Heap Diagnostics",
+      "core_question": "How should a C systems program handle valgrind and heap diagnostics safely and predictably?",
+      "things_to_check": [
+        "What problem does valgrind and heap diagnostics solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for valgrind and heap diagnostics. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-28",
+      "title": "Fuzz Testing a C Parser",
+      "core_question": "How should a C systems program handle fuzz testing a c parser safely and predictably?",
+      "things_to_check": [
+        "What problem does fuzz testing a c parser solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for fuzz testing a c parser. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-29",
+      "title": "Property-Based Testing in C",
+      "core_question": "How should a C systems program handle property-based testing in c safely and predictably?",
+      "things_to_check": [
+        "What problem does property-based testing in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for property-based testing in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-09-30",
+      "title": "Boundary-Value Testing",
+      "core_question": "How should a C systems program handle boundary-value testing safely and predictably?",
+      "things_to_check": [
+        "What problem does boundary-value testing solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for boundary-value testing. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-01",
+      "title": "Unit-Test Harnesses in C",
+      "core_question": "How should a C systems program handle unit-test harnesses in c safely and predictably?",
+      "things_to_check": [
+        "What problem does unit-test harnesses in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for unit-test harnesses in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-02",
+      "title": "Test Doubles and Dependency Injection in C",
+      "core_question": "How should a C systems program handle test doubles and dependency injection in c safely and predictably?",
+      "things_to_check": [
+        "What problem does test doubles and dependency injection in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for test doubles and dependency injection in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-03",
+      "title": "Deterministic Tests with a Fake Clock",
+      "core_question": "How should a C systems program handle deterministic tests with a fake clock safely and predictably?",
+      "things_to_check": [
+        "What problem does deterministic tests with a fake clock solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for deterministic tests with a fake clock. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-04",
+      "title": "Reproducible Builds",
+      "core_question": "How should a C systems program handle reproducible builds safely and predictably?",
+      "things_to_check": [
+        "What problem does reproducible builds solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for reproducible builds. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-05",
+      "title": "Makefile Dependency Tracking",
+      "core_question": "How should a C systems program handle makefile dependency tracking safely and predictably?",
+      "things_to_check": [
+        "What problem does makefile dependency tracking solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for makefile dependency tracking. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-06",
+      "title": "Static and Shared Library Versioning",
+      "core_question": "How should a C systems program handle static and shared library versioning safely and predictably?",
+      "things_to_check": [
+        "What problem does static and shared library versioning solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for static and shared library versioning. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-07",
+      "title": "Symbol Visibility in Shared Libraries",
+      "core_question": "How should a C systems program handle symbol visibility in shared libraries safely and predictably?",
+      "things_to_check": [
+        "What problem does symbol visibility in shared libraries solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for symbol visibility in shared libraries. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-08",
+      "title": "Linker Scripts and Memory Regions",
+      "core_question": "How should a C systems program handle linker scripts and memory regions safely and predictably?",
+      "things_to_check": [
+        "What problem does linker scripts and memory regions solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for linker scripts and memory regions. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-09",
+      "title": "Cross-Compilation Toolchains",
+      "core_question": "How should a C systems program handle cross-compilation toolchains safely and predictably?",
+      "things_to_check": [
+        "What problem does cross-compilation toolchains solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for cross-compilation toolchains. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-10",
+      "title": "CMake Targets and Usage Requirements",
+      "core_question": "How should a C systems program handle cmake targets and usage requirements safely and predictably?",
+      "things_to_check": [
+        "What problem does cmake targets and usage requirements solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for cmake targets and usage requirements. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-11",
+      "title": "Build Configurations and Feature Flags",
+      "core_question": "How should a C systems program handle build configurations and feature flags safely and predictably?",
+      "things_to_check": [
+        "What problem does build configurations and feature flags solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for build configurations and feature flags. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-12",
+      "title": "Continuous Integration for C Projects",
+      "core_question": "How should a C systems program handle continuous integration for c projects safely and predictably?",
+      "things_to_check": [
+        "What problem does continuous integration for c projects solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for continuous integration for c projects. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-13",
+      "title": "Code Coverage for C",
+      "core_question": "How should a C systems program handle code coverage for c safely and predictably?",
+      "things_to_check": [
+        "What problem does code coverage for c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for code coverage for c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-14",
+      "title": "Benchmark Design and Measurement",
+      "core_question": "How should a C systems program handle benchmark design and measurement safely and predictably?",
+      "things_to_check": [
+        "What problem does benchmark design and measurement solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for benchmark design and measurement. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-15",
+      "title": "Flame Graph Interpretation and CPU Profiling",
+      "core_question": "How should a C systems program handle flame graph interpretation and cpu profiling safely and predictably?",
+      "things_to_check": [
+        "What problem does flame graph interpretation and cpu profiling solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for flame graph interpretation and cpu profiling. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-16",
+      "title": "Flame Graphs for Native Programs",
+      "core_question": "How should a C systems program handle flame graphs for native programs safely and predictably?",
+      "things_to_check": [
+        "What problem does flame graphs for native programs solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for flame graphs for native programs. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-17",
+      "title": "Compiler Optimization Reports",
+      "core_question": "How should a C systems program handle compiler optimization reports safely and predictably?",
+      "things_to_check": [
+        "What problem does compiler optimization reports solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for compiler optimization reports. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-18",
+      "title": "Assembly Inspection for C",
+      "core_question": "How should a C systems program handle assembly inspection for c safely and predictably?",
+      "things_to_check": [
+        "What problem does assembly inspection for c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for assembly inspection for c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-19",
+      "title": "Debugging with GDB",
+      "core_question": "How should a C systems program handle debugging with gdb safely and predictably?",
+      "things_to_check": [
+        "What problem does debugging with gdb solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for debugging with gdb. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-20",
+      "title": "Core Dumps and Postmortem Debugging",
+      "core_question": "How should a C systems program handle core dumps and postmortem debugging safely and predictably?",
+      "things_to_check": [
+        "What problem does core dumps and postmortem debugging solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for core dumps and postmortem debugging. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-21",
+      "title": "DWARF Debug Information",
+      "core_question": "How should a C systems program handle dwarf debug information safely and predictably?",
+      "things_to_check": [
+        "What problem does dwarf debug information solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for dwarf debug information. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-22",
+      "title": "Logging Levels and Structured Logs",
+      "core_question": "How should a C systems program handle logging levels and structured logs safely and predictably?",
+      "things_to_check": [
+        "What problem does logging levels and structured logs solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for logging levels and structured logs. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-23",
+      "title": "Error Codes and Error Context",
+      "core_question": "How should a C systems program handle error codes and error context safely and predictably?",
+      "things_to_check": [
+        "What problem does error codes and error context solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for error codes and error context. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-24",
+      "title": "errno and System Call Errors",
+      "core_question": "How should a C systems program handle errno and system call errors safely and predictably?",
+      "things_to_check": [
+        "What problem does errno and system call errors solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for errno and system call errors. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-25",
+      "title": "Resource Cleanup with goto",
+      "core_question": "How should a C systems program handle resource cleanup with goto safely and predictably?",
+      "things_to_check": [
+        "What problem does resource cleanup with goto solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for resource cleanup with goto. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-26",
+      "title": "Signal-Safe Cleanup",
+      "core_question": "How should a C systems program handle signal-safe cleanup safely and predictably?",
+      "things_to_check": [
+        "What problem does signal-safe cleanup solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for signal-safe cleanup. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-27",
+      "title": "Process Exit Codes and Shell Pipelines",
+      "core_question": "How should a C systems program handle process exit codes and shell pipelines safely and predictably?",
+      "things_to_check": [
+        "What problem does process exit codes and shell pipelines solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for process exit codes and shell pipelines. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-28",
+      "title": "Layered Configuration and Reload Policies",
+      "core_question": "How should a C systems program handle layered configuration and reload policies safely and predictably?",
+      "things_to_check": [
+        "What problem does layered configuration and reload policies solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for layered configuration and reload policies. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-29",
+      "title": "Command-Line Parsing in C",
+      "core_question": "How should a C systems program handle command-line parsing in c safely and predictably?",
+      "things_to_check": [
+        "What problem does command-line parsing in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for command-line parsing in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-30",
+      "title": "Portable File-System Paths",
+      "core_question": "How should a C systems program handle portable file-system paths safely and predictably?",
+      "things_to_check": [
+        "What problem does portable file-system paths solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for portable file-system paths. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-10-31",
+      "title": "Directory Traversal with POSIX APIs",
+      "core_question": "How should a C systems program handle directory traversal with posix apis safely and predictably?",
+      "things_to_check": [
+        "What problem does directory traversal with posix apis solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for directory traversal with posix apis. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-01",
+      "title": "Temporary Files and Secure Creation",
+      "core_question": "How should a C systems program handle temporary files and secure creation safely and predictably?",
+      "things_to_check": [
+        "What problem does temporary files and secure creation solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for temporary files and secure creation. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-02",
+      "title": "File Locks and Advisory Locking",
+      "core_question": "How should a C systems program handle file locks and advisory locking safely and predictably?",
+      "things_to_check": [
+        "What problem does file locks and advisory locking solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for file locks and advisory locking. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-03",
+      "title": "Atomic File Replacement",
+      "core_question": "How should a C systems program handle atomic file replacement safely and predictably?",
+      "things_to_check": [
+        "What problem does atomic file replacement solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for atomic file replacement. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-04",
+      "title": "Durable Writes and fsync",
+      "core_question": "How should a C systems program handle durable writes and fsync safely and predictably?",
+      "things_to_check": [
+        "What problem does durable writes and fsync solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for durable writes and fsync. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-05",
+      "title": "File Permissions and umask",
+      "core_question": "How should a C systems program handle file permissions and umask safely and predictably?",
+      "things_to_check": [
+        "What problem does file permissions and umask solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for file permissions and umask. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-06",
+      "title": "User IDs and Group IDs",
+      "core_question": "How should a C systems program handle user ids and group ids safely and predictably?",
+      "things_to_check": [
+        "What problem does user ids and group ids solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for user ids and group ids. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-07",
+      "title": "Privilege Dropping",
+      "core_question": "How should a C systems program handle privilege dropping safely and predictably?",
+      "things_to_check": [
+        "What problem does privilege dropping solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for privilege dropping. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-08",
+      "title": "Process Groups and Sessions",
+      "core_question": "How should a C systems program handle process groups and sessions safely and predictably?",
+      "things_to_check": [
+        "What problem does process groups and sessions solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for process groups and sessions. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-09",
+      "title": "Daemon Process Design",
+      "core_question": "How should a C systems program handle daemon process design safely and predictably?",
+      "things_to_check": [
+        "What problem does daemon process design solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for daemon process design. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-10",
+      "title": "Subprocess Management with waitpid",
+      "core_question": "How should a C systems program handle subprocess management with waitpid safely and predictably?",
+      "things_to_check": [
+        "What problem does subprocess management with waitpid solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for subprocess management with waitpid. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-11",
+      "title": "Pipes with Nonblocking I/O",
+      "core_question": "How should a C systems program handle pipes with nonblocking i/o safely and predictably?",
+      "things_to_check": [
+        "What problem does pipes with nonblocking i/o solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for pipes with nonblocking i/o. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-12",
+      "title": "Readiness APIs: select and poll",
+      "core_question": "How should a C systems program handle readiness apis: select and poll safely and predictably?",
+      "things_to_check": [
+        "What problem does readiness apis: select and poll solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for readiness apis: select and poll. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-13",
+      "title": "Edge-Triggered I/O with epoll",
+      "core_question": "How should a C systems program handle edge-triggered i/o with epoll safely and predictably?",
+      "things_to_check": [
+        "What problem does edge-triggered i/o with epoll solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for edge-triggered i/o with epoll. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-14",
+      "title": "Event Loops in C",
+      "core_question": "How should a C systems program handle event loops in c safely and predictably?",
+      "things_to_check": [
+        "What problem does event loops in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for event loops in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-15",
+      "title": "Timerfd and Monotonic Timers",
+      "core_question": "How should a C systems program handle timerfd and monotonic timers safely and predictably?",
+      "things_to_check": [
+        "What problem does timerfd and monotonic timers solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for timerfd and monotonic timers. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-16",
+      "title": "Unix Socket Credentials and Peer Authentication",
+      "core_question": "How should a C systems program handle unix socket credentials and peer authentication safely and predictably?",
+      "things_to_check": [
+        "What problem does unix socket credentials and peer authentication solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for unix socket credentials and peer authentication. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-17",
+      "title": "TCP Connection Lifecycle",
+      "core_question": "How should a C systems program handle tcp connection lifecycle safely and predictably?",
+      "things_to_check": [
+        "What problem does tcp connection lifecycle solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for tcp connection lifecycle. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-18",
+      "title": "Socket Address Resolution",
+      "core_question": "How should a C systems program handle socket address resolution safely and predictably?",
+      "things_to_check": [
+        "What problem does socket address resolution solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for socket address resolution. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-19",
+      "title": "Nonblocking TCP Connect",
+      "core_question": "How should a C systems program handle nonblocking tcp connect safely and predictably?",
+      "things_to_check": [
+        "What problem does nonblocking tcp connect solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for nonblocking tcp connect. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-20",
+      "title": "TCP Framing and Partial Reads",
+      "core_question": "How should a C systems program handle tcp framing and partial reads safely and predictably?",
+      "things_to_check": [
+        "What problem does tcp framing and partial reads solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for tcp framing and partial reads. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-21",
+      "title": "Backpressure in Network Services",
+      "core_question": "How should a C systems program handle backpressure in network services safely and predictably?",
+      "things_to_check": [
+        "What problem does backpressure in network services solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for backpressure in network services. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-22",
+      "title": "Graceful Connection Shutdown",
+      "core_question": "How should a C systems program handle graceful connection shutdown safely and predictably?",
+      "things_to_check": [
+        "What problem does graceful connection shutdown solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for graceful connection shutdown. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-23",
+      "title": "Socket Timeouts and Cancellation",
+      "core_question": "How should a C systems program handle socket timeouts and cancellation safely and predictably?",
+      "things_to_check": [
+        "What problem does socket timeouts and cancellation solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for socket timeouts and cancellation. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-24",
+      "title": "DNS Caching and Resolver Behavior",
+      "core_question": "How should a C systems program handle dns caching and resolver behavior safely and predictably?",
+      "things_to_check": [
+        "What problem does dns caching and resolver behavior solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for dns caching and resolver behavior. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-25",
+      "title": "TLS Integration from C",
+      "core_question": "How should a C systems program handle tls integration from c safely and predictably?",
+      "things_to_check": [
+        "What problem does tls integration from c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for tls integration from c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-26",
+      "title": "Certificate Validation and Trust Stores",
+      "core_question": "How should a C systems program handle certificate validation and trust stores safely and predictably?",
+      "things_to_check": [
+        "What problem does certificate validation and trust stores solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for certificate validation and trust stores. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-27",
+      "title": "HTTP Parsing and Message Boundaries",
+      "core_question": "How should a C systems program handle http parsing and message boundaries safely and predictably?",
+      "things_to_check": [
+        "What problem does http parsing and message boundaries solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for http parsing and message boundaries. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-28",
+      "title": "Protocol State Machines",
+      "core_question": "How should a C systems program handle protocol state machines safely and predictably?",
+      "things_to_check": [
+        "What problem does protocol state machines solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for protocol state machines. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-29",
+      "title": "Defensive Binary Protocol Parsing",
+      "core_question": "How should a C systems program handle defensive binary protocol parsing safely and predictably?",
+      "things_to_check": [
+        "What problem does defensive binary protocol parsing solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for defensive binary protocol parsing. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-11-30",
+      "title": "Endianness and Portable Serialization",
+      "core_question": "How should a C systems program handle endianness and portable serialization safely and predictably?",
+      "things_to_check": [
+        "What problem does endianness and portable serialization solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for endianness and portable serialization. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-01",
+      "title": "Versioned File Formats",
+      "core_question": "How should a C systems program handle versioned file formats safely and predictably?",
+      "things_to_check": [
+        "What problem does versioned file formats solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for versioned file formats. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-02",
+      "title": "Checksums and Data Integrity",
+      "core_question": "How should a C systems program handle checksums and data integrity safely and predictably?",
+      "things_to_check": [
+        "What problem does checksums and data integrity solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for checksums and data integrity. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-03",
+      "title": "Cryptographic Hash APIs",
+      "core_question": "How should a C systems program handle cryptographic hash apis safely and predictably?",
+      "things_to_check": [
+        "What problem does cryptographic hash apis solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for cryptographic hash apis. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-04",
+      "title": "Random Number Generation from the OS",
+      "core_question": "How should a C systems program handle random number generation from the os safely and predictably?",
+      "things_to_check": [
+        "What problem does random number generation from the os solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for random number generation from the os. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-05",
+      "title": "Secret Handling in Native Programs",
+      "core_question": "How should a C systems program handle secret handling in native programs safely and predictably?",
+      "things_to_check": [
+        "What problem does secret handling in native programs solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for secret handling in native programs. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-06",
+      "title": "Input Validation at Trust Boundaries",
+      "core_question": "How should a C systems program handle input validation at trust boundaries safely and predictably?",
+      "things_to_check": [
+        "What problem does input validation at trust boundaries solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for input validation at trust boundaries. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-07",
+      "title": "Integer Overflow in Length Calculations",
+      "core_question": "How should a C systems program handle integer overflow in length calculations safely and predictably?",
+      "things_to_check": [
+        "What problem does integer overflow in length calculations solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for integer overflow in length calculations. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-08",
+      "title": "Format-String Vulnerabilities",
+      "core_question": "How should a C systems program handle format-string vulnerabilities safely and predictably?",
+      "things_to_check": [
+        "What problem does format-string vulnerabilities solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for format-string vulnerabilities. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-09",
+      "title": "Use-After-Free Vulnerabilities",
+      "core_question": "How should a C systems program handle use-after-free vulnerabilities safely and predictably?",
+      "things_to_check": [
+        "What problem does use-after-free vulnerabilities solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for use-after-free vulnerabilities. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-10",
+      "title": "Double-Free and Invalid-Free Bugs",
+      "core_question": "How should a C systems program handle double-free and invalid-free bugs safely and predictably?",
+      "things_to_check": [
+        "What problem does double-free and invalid-free bugs solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for double-free and invalid-free bugs. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-11",
+      "title": "Race Conditions in Shared State",
+      "core_question": "How should a C systems program handle race conditions in shared state safely and predictably?",
+      "things_to_check": [
+        "What problem does race conditions in shared state solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for race conditions in shared state. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-12",
+      "title": "Deadlock Detection and Lock Ordering",
+      "core_question": "How should a C systems program handle deadlock detection and lock ordering safely and predictably?",
+      "things_to_check": [
+        "What problem does deadlock detection and lock ordering solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for deadlock detection and lock ordering. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-13",
+      "title": "Read-Write Locks and Their Tradeoffs",
+      "core_question": "How should a C systems program handle read-write locks and their tradeoffs safely and predictably?",
+      "things_to_check": [
+        "What problem does read-write locks and their tradeoffs solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for read-write locks and their tradeoffs. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-14",
+      "title": "Lock-Free Reclamation Basics",
+      "core_question": "How should a C systems program handle lock-free reclamation basics safely and predictably?",
+      "things_to_check": [
+        "What problem does lock-free reclamation basics solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for lock-free reclamation basics. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-15",
+      "title": "Thread Pools and Work Queues",
+      "core_question": "How should a C systems program handle thread pools and work queues safely and predictably?",
+      "things_to_check": [
+        "What problem does thread pools and work queues solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for thread pools and work queues. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-16",
+      "title": "Cancellation-Safe Thread Functions",
+      "core_question": "How should a C systems program handle cancellation-safe thread functions safely and predictably?",
+      "things_to_check": [
+        "What problem does cancellation-safe thread functions solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for cancellation-safe thread functions. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-17",
+      "title": "Process Supervision and Restart Policies",
+      "core_question": "How should a C systems program handle process supervision and restart policies safely and predictably?",
+      "things_to_check": [
+        "What problem does process supervision and restart policies solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for process supervision and restart policies. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-18",
+      "title": "Graceful Shutdown of a Service",
+      "core_question": "How should a C systems program handle graceful shutdown of a service safely and predictably?",
+      "things_to_check": [
+        "What problem does graceful shutdown of a service solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for graceful shutdown of a service. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-19",
+      "title": "Health Checks and Liveness Signals",
+      "core_question": "How should a C systems program handle health checks and liveness signals safely and predictably?",
+      "things_to_check": [
+        "What problem does health checks and liveness signals solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for health checks and liveness signals. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-20",
+      "title": "Configuration Reload with SIGHUP",
+      "core_question": "How should a C systems program handle configuration reload with sighup safely and predictably?",
+      "things_to_check": [
+        "What problem does configuration reload with sighup solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for configuration reload with sighup. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-21",
+      "title": "Metrics for Long-Running C Services",
+      "core_question": "How should a C systems program handle metrics for long-running c services safely and predictably?",
+      "things_to_check": [
+        "What problem does metrics for long-running c services solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for metrics for long-running c services. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-22",
+      "title": "Tracing Request Lifecycles",
+      "core_question": "How should a C systems program handle tracing request lifecycles safely and predictably?",
+      "things_to_check": [
+        "What problem does tracing request lifecycles solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for tracing request lifecycles. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-23",
+      "title": "Rate Limiting in a C Server",
+      "core_question": "How should a C systems program handle rate limiting in a c server safely and predictably?",
+      "things_to_check": [
+        "What problem does rate limiting in a c server solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for rate limiting in a c server. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-24",
+      "title": "Bounded Queues and Overload Handling",
+      "core_question": "How should a C systems program handle bounded queues and overload handling safely and predictably?",
+      "things_to_check": [
+        "What problem does bounded queues and overload handling solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for bounded queues and overload handling. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-25",
+      "title": "Plugin Interfaces and ABI Stability",
+      "core_question": "How should a C systems program handle plugin interfaces and abi stability safely and predictably?",
+      "things_to_check": [
+        "What problem does plugin interfaces and abi stability solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for plugin interfaces and abi stability. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-26",
+      "title": "Embedding a Scripting Runtime in C",
+      "core_question": "How should a C systems program handle embedding a scripting runtime in c safely and predictably?",
+      "things_to_check": [
+        "What problem does embedding a scripting runtime in c solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for embedding a scripting runtime in c. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-27",
+      "title": "Language Bindings for C Libraries",
+      "core_question": "How should a C systems program handle language bindings for c libraries safely and predictably?",
+      "things_to_check": [
+        "What problem does language bindings for c libraries solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for language bindings for c libraries. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-28",
+      "title": "Maintaining C API Compatibility",
+      "core_question": "How should a C systems program handle maintaining c api compatibility safely and predictably?",
+      "things_to_check": [
+        "What problem does maintaining c api compatibility solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for maintaining c api compatibility. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-29",
+      "title": "Documenting Contracts for C APIs",
+      "core_question": "How should a C systems program handle documenting contracts for c apis safely and predictably?",
+      "things_to_check": [
+        "What problem does documenting contracts for c apis solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for documenting contracts for c apis. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-30",
+      "title": "C23 Features and Compiler Support",
+      "core_question": "How should a C systems program handle c23 features and compiler support safely and predictably?",
+      "things_to_check": [
+        "What problem does c23 features and compiler support solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for c23 features and compiler support. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
+    },
+    {
+      "date": "2027-12-31",
+      "title": "Portability Across POSIX Systems",
+      "core_question": "How should a C systems program handle portability across posix systems safely and predictably?",
+      "things_to_check": [
+        "What problem does portability across posix systems solve, and what assumptions does it require?",
+        "Which resource, lifetime, ordering, or portability rules must stay true?",
+        "What are the boundary cases and common failure modes?",
+        "How can the behavior be inspected or verified on the target platform?"
+      ],
+      "exercise": "Build a small C example for portability across posix systems. Exercise normal, boundary, and failure cases, then document the guarantees and limitations you observed."
     }
   ]
 }
