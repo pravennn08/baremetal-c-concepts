@@ -1786,4 +1786,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-04 -->
+<!-- daily-concept-index: 95 -->
+## 2026-12-04 — Minimum Spanning Trees
+
+**Core question:** How to find a minimum spanning tree?
+
+**Things to check:**
+
+- What is the difference between Prim's and Kruskal's?
+- How to implement disjoint set union?
+- What are the edge-case handling strategies?
+- How to prove correctness?
+
+**Exercise:** Implement Kruskal's algorithm with union-find. Test on a graph with cycles.
+
+**My notes:**
+
 - 
