@@ -1805,4 +1805,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-05 -->
+<!-- daily-concept-index: 96 -->
+## 2026-12-05 — Regex Engines in C
+
+**Core question:** How to implement pattern matching?
+
+**Things to check:**
+
+- What are the NFA vs DFA approaches?
+- How to implement a backtracking engine?
+- How to handle Kleene star and alternation?
+- What are the performance pitfalls?
+
+**Exercise:** Implement a simple regex matcher supporting '^', '$', '.', '*', and character classes. Use recursive descent.
+
+**My notes:**
+
 - 
