@@ -1824,4 +1824,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-06 -->
+<!-- daily-concept-index: 97 -->
+## 2026-12-06 — JSON Parsing in C
+
+**Core question:** How to write an efficient JSON parser?
+
+**Things to check:**
+
+- What are the tokenization stages?
+- How to build the parse tree?
+- How to handle character encoding?
+- How to support streaming parsing?
+
+**Exercise:** Implement a JSON parser that builds a DOM tree. Support parse and pretty-print operations.
+
+**My notes:**
+
 - 
