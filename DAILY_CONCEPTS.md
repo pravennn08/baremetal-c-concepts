@@ -1843,4 +1843,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-07 -->
+<!-- daily-concept-index: 98 -->
+## 2026-12-07 — Base64 Encoding
+
+**Core question:** How to encode binary data as text?
+
+**Things to check:**
+
+- What is the Base64 alphabet?
+- How to handle padding?
+- What are the encoding/decoding pitfalls?
+- How to optimize for performance?
+
+**Exercise:** Implement Base64 encode and decode functions. Include URL-safe variants and benchmark throughput.
+
+**My notes:**
+
 - 
