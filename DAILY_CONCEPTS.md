@@ -1862,4 +1862,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-08 -->
+<!-- daily-concept-index: 99 -->
+## 2026-12-08 — CRC and Checksums
+
+**Core question:** How to detect data corruption?
+
+**Things to check:**
+
+- What are CRC32 and other algorithms?
+- How to implement CRC computation?
+- How to detect accidental vs malicious corruption?
+- How to choose the right checksum?
+
+**Exercise:** Implement CRC32 and compare with a simple checksum. Test on various data patterns.
+
+**My notes:**
+
 - 
