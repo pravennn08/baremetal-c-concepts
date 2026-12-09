@@ -1881,4 +1881,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-09 -->
+<!-- daily-concept-index: 100 -->
+## 2026-12-09 — Hashing Algorithms
+
+**Core question:** How to choose and implement hash functions?
+
+**Things to check:**
+
+- What are the characteristics of a good hash function?
+- How to implement FNV, MurmurHash, etc.?
+- What is hash table collision handling?
+- How to protect against hash flooding attacks?
+
+**Exercise:** Implement FNV-1a hash for strings. Create a benchmark to test distribution and collision rates.
+
+**My notes:**
+
 - 
