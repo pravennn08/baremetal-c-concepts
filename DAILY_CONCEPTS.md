@@ -1900,4 +1900,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-10 -->
+<!-- daily-concept-index: 101 -->
+## 2026-12-10 — String Algorithms: Levenshtein Distance
+
+**Core question:** How to measure string similarity?
+
+**Things to check:**
+
+- What is the dynamic programming solution?
+- How to optimize space usage?
+- How to handle Unicode?
+- What are the practical applications?
+
+**Exercise:** Implement Levenshtein distance with O(mn) time and O(min(m,n)) space. Add support for weighted costs.
+
+**My notes:**
+
 - 
