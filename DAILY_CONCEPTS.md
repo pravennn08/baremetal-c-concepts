@@ -1919,4 +1919,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-11 -->
+<!-- daily-concept-index: 102 -->
+## 2026-12-11 — Memory Mapped Files
+
+**Core question:** How to access files as memory?
+
+**Things to check:**
+
+- How to use mmap vs read/write?
+- What are the performance implications?
+- How to handle file size changes?
+- How to use shared memory via mmap?
+
+**Exercise:** Write a program that maps a large file into memory and processes it. Compare performance with read/write loop.
+
+**My notes:**
+
 - 
