@@ -1938,4 +1938,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-12 -->
+<!-- daily-concept-index: 103 -->
+## 2026-12-12 — Non-Blocking Sockets
+
+**Core question:** How to handle non-blocking network I/O?
+
+**Things to check:**
+
+- How to set a socket to non-blocking mode?
+- How to handle EAGAIN/EWOULDBLOCK?
+- How to monitor multiple sockets?
+- How to avoid busy loops?
+
+**Exercise:** Write a non-blocking TCP client that connects to a server, sends a request, and handles partial sends/recvs.
+
+**My notes:**
+
 - 
