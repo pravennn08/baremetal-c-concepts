@@ -1957,4 +1957,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-13 -->
+<!-- daily-concept-index: 104 -->
+## 2026-12-13 — Event Loops
+
+**Core question:** How to structure event-driven programs?
+
+**Things to check:**
+
+- What is the event loop pattern?
+- How to handle timers and I/O in one loop?
+- How to avoid blocking in event handlers?
+- How to implement a simple event loop?
+
+**Exercise:** Implement a simple event loop that monitors file descriptors and timers. Add a callback system.
+
+**My notes:**
+
 - 
