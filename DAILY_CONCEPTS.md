@@ -1976,4 +1976,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-14 -->
+<!-- daily-concept-index: 105 -->
+## 2026-12-14 — Asynchronous HTTP Client
+
+**Core question:** How to make HTTP requests without blocking?
+
+**Things to check:**
+
+- How to parse HTTP responses?
+- How to handle connection reuse?
+- How to implement retries and timeouts?
+- How to handle multiple requests concurrently?
+
+**Exercise:** Implement an asynchronous HTTP client using non-blocking sockets and epoll. Support HTTP/1.1 with persistent connections.
+
+**My notes:**
+
 - 
