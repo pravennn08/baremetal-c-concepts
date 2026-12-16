@@ -1995,4 +1995,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-16 -->
+<!-- daily-concept-index: 106 -->
+## 2026-12-16 — Load Balancing and Round Robin
+
+**Core question:** How to distribute work across workers?
+
+**Things to check:**
+
+- What are the different load balancing strategies?
+- How to implement round robin?
+- How to handle worker failures?
+- How to implement weighted distribution?
+
+**Exercise:** Implement a round-robin load balancer that distributes client connections to a pool of backend servers.
+
+**My notes:**
+
 - 
