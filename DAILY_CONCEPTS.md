@@ -2014,4 +2014,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-17 -->
+<!-- daily-concept-index: 107 -->
+## 2026-12-17 — Rate Limiting
+
+**Core question:** How to control the rate of requests?
+
+**Things to check:**
+
+- What is the token bucket algorithm?
+- How to implement the leaky bucket?
+- How to handle distributed rate limiting?
+- How to avoid lock contention?
+
+**Exercise:** Implement a token bucket rate limiter. Support burst capacity and refill rate. Add thread safety.
+
+**My notes:**
+
 - 
