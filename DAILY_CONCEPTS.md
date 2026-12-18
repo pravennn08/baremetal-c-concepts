@@ -2033,4 +2033,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-18 -->
+<!-- daily-concept-index: 108 -->
+## 2026-12-18 — Object Pooling
+
+**Core question:** How to reuse expensive objects?
+
+**Things to check:**
+
+- What are the benefits of object pooling?
+- How to implement a connection pool?
+- How to handle object lifecycle?
+- How to test pool implementation?
+
+**Exercise:** Implement a database connection pool that creates connections on demand and reuses them.
+
+**My notes:**
+
 - 
