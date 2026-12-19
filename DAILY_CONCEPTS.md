@@ -2071,4 +2071,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-20 -->
+<!-- daily-concept-index: 110 -->
+## 2026-12-20 — Backpressure and Flow Control
+
+**Core question:** How to avoid overwhelming consumer?
+
+**Things to check:**
+
+- What is backpressure and why is it needed?
+- How to implement event-based backpressure?
+- How to handle buffer overruns?
+- How to implement adaptive flow control?
+
+**Exercise:** Implement a producer-consumer system with backpressure where the producer slows down when the queue is full.
+
+**My notes:**
+
 - 
