@@ -2052,4 +2052,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-19 -->
+<!-- daily-concept-index: 109 -->
+## 2026-12-19 — RPC Frameworks in C
+
+**Core question:** How to implement remote procedure calls?
+
+**Things to check:**
+
+- What is the serialization and deserialization?
+- How to handle transport and marshalling?
+- How to manage request-response matching?
+- How to handle timeouts?
+
+**Exercise:** Implement a simple RPC system with a protocol that handles serialization, request/response correlation, and retries.
+
+**My notes:**
+
 - 
