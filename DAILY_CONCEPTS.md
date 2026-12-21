@@ -2090,4 +2090,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-21 -->
+<!-- daily-concept-index: 111 -->
+## 2026-12-21 — Configurable Logging
+
+**Core question:** How to implement a flexible logging system?
+
+**Things to check:**
+
+- How to support multiple log levels?
+- How to format log messages?
+- How to configure outputs (file, syslog, stdout)?
+- How to make it thread-safe?
+
+**Exercise:** Implement a logging library with configurable levels, formatting, and outputs. Support rotation and thread safety.
+
+**My notes:**
+
 - 
