@@ -2109,4 +2109,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-22 -->
+<!-- daily-concept-index: 112 -->
+## 2026-12-22 — Metrics and Monitoring
+
+**Core question:** How to expose application metrics?
+
+**Things to check:**
+
+- How to track request rates and latencies?
+- How to expose metrics to monitoring systems?
+- How to avoid performance impact?
+- How to aggregate metrics?
+
+**Exercise:** Add metrics to a server: request count, request duration, and error count. Expose them via an HTTP endpoint.
+
+**My notes:**
+
 - 
