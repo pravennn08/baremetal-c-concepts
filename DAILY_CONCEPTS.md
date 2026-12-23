@@ -2128,4 +2128,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-23 -->
+<!-- daily-concept-index: 113 -->
+## 2026-12-23 — Health Checks
+
+**Core question:** How to implement liveness and readiness probes?
+
+**Things to check:**
+
+- What is the difference between liveness and readiness?
+- How to implement health endpoints?
+- How to check dependencies?
+- How to handle startup delays?
+
+**Exercise:** Add liveness and readiness endpoints to a server. Include checks for database and external dependencies.
+
+**My notes:**
+
 - 
