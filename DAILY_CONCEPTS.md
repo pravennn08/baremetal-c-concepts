@@ -2147,4 +2147,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-24 -->
+<!-- daily-concept-index: 114 -->
+## 2026-12-24 — Signal Handling in Servers
+
+**Core question:** How to handle signals in long-running processes?
+
+**Things to check:**
+
+- How to handle SIGTERM gracefully?
+- How to implement hot reload on SIGHUP?
+- How to avoid signal race conditions?
+- How to use signalfd?
+
+**Exercise:** Implement a server that reloads its configuration on SIGHUP and exits gracefully on SIGTERM.
+
+**My notes:**
+
 - 
