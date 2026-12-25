@@ -2166,4 +2166,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-25 -->
+<!-- daily-concept-index: 115 -->
+## 2026-12-25 — Compression with zlib
+
+**Core question:** How to compress and decompress data in C?
+
+**Things to check:**
+
+- How to use zlib streaming API?
+- How to handle compressed data in chunks?
+- How to choose compression level?
+- How to handle memory allocation?
+
+**Exercise:** Implement a utility that compresses files using zlib. Add decompression and streaming support.
+
+**My notes:**
+
 - 
