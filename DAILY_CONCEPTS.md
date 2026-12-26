@@ -2185,4 +2185,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-26 -->
+<!-- daily-concept-index: 116 -->
+## 2026-12-26 — B-Trees
+
+**Core question:** How to implement a balanced disk-friendly tree?
+
+**Things to check:**
+
+- What are the B-tree properties?
+- How to handle split and merge?
+- How to optimize for disk I/O?
+- How to implement B+ tree?
+
+**Exercise:** Implement an in-memory B-tree with support for insert, search, and range queries.
+
+**My notes:**
+
 - 
