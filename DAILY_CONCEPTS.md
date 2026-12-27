@@ -2204,4 +2204,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-27 -->
+<!-- daily-concept-index: 117 -->
+## 2026-12-27 — LSM Trees
+
+**Core question:** How to implement log-structured merge trees?
+
+**Things to check:**
+
+- What are the components of an LSM tree?
+- How to handle compaction?
+- How to implement memtables and SSTables?
+- What are the read amplification concerns?
+
+**Exercise:** Implement a simple LSM tree with in-memory memtable and disk SSTables. Support compaction.
+
+**My notes:**
+
 - 
