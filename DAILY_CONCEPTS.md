@@ -2223,4 +2223,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-28 -->
+<!-- daily-concept-index: 118 -->
+## 2026-12-28 — Write-Ahead Logging
+
+**Core question:** How to ensure durability in storage systems?
+
+**Things to check:**
+
+- What is a WAL and why is it needed?
+- How to write to a WAL durably?
+- How to recover from a WAL?
+- How to handle checkpointing?
+
+**Exercise:** Implement a simple key-value store with a write-ahead log for durability. Recover state from the log on startup.
+
+**My notes:**
+
 - 
