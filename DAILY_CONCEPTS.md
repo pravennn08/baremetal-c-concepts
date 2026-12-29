@@ -2242,4 +2242,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-29 -->
+<!-- daily-concept-index: 119 -->
+## 2026-12-29 — Concurrent Data Structures
+
+**Core question:** How to make data structures thread-safe?
+
+**Things to check:**
+
+- What are the different concurrency strategies?
+- How to implement a concurrent queue?
+- How to handle lock contention?
+- How to use lock-free techniques?
+
+**Exercise:** Implement a thread-safe queue with multiple producers and consumers using mutexes. Then implement a lock-free version.
+
+**My notes:**
+
 - 
