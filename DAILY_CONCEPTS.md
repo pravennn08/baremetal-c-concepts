@@ -2261,4 +2261,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-30 -->
+<!-- daily-concept-index: 120 -->
+## 2026-12-30 — Readers-Writers Problem
+
+**Core question:** How to manage concurrent access to shared data?
+
+**Things to check:**
+
+- What are the reader-writer solutions?
+- How to implement writer-priority?
+- How to implement reader-priority?
+- How to avoid starvation?
+
+**Exercise:** Implement a shared database with reader-writer locks. Include scenarios where writers have priority.
+
+**My notes:**
+
 - 
