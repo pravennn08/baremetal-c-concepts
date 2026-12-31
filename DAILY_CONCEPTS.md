@@ -2280,4 +2280,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2026-12-31 -->
+<!-- daily-concept-index: 121 -->
+## 2026-12-31 — Producer-Consumer
+
+**Core question:** How to coordinate between producers and consumers?
+
+**Things to check:**
+
+- How to implement a bounded buffer?
+- How to handle full/empty conditions?
+- How to implement multiple producers/consumers?
+- How to use condition variables?
+
+**Exercise:** Implement a bounded buffer with pthreads condition variables. Test with multiple producers and consumers.
+
+**My notes:**
+
 - 
