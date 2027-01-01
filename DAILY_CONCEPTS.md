@@ -2299,4 +2299,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2027-01-01 -->
+<!-- daily-concept-index: 122 -->
+## 2027-01-01 — Atomic vs Locking Performance
+
+**Core question:** When to use atomic operations vs locks?
+
+**Things to check:**
+
+- What are the performance differences?
+- How to measure and compare?
+- What are the scalability implications?
+- How to choose the right synchronization?
+
+**Exercise:** Benchmark a counter with mutex, spinlock, and atomic operations. Analyze scalability with increasing threads.
+
+**My notes:**
+
 - 
