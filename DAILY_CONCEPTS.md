@@ -2318,4 +2318,23 @@ One backend-engineering study prompt is published automatically each day. My not
 
 **My notes:**
 
+-
+
+<!-- daily-concept-date: 2027-01-02 -->
+<!-- daily-concept-index: 123 -->
+## 2027-01-02 — Message Passing with MPI
+
+**Core question:** How to implement distributed computing?
+
+**Things to check:**
+
+- What is the MPI programming model?
+- How to send/receive messages?
+- How to handle collective operations?
+- What are the communication patterns?
+
+**Exercise:** Implement a distributed sum across MPI processes. Each process computes a partial sum, and the root aggregates.
+
+**My notes:**
+
 - 
